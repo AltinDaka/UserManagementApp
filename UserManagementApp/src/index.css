@@ -1,0 +1,68 @@
+#root {
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: clamp(14px, 1.5vw, 16px); 
+  line-height: 1.6;
+}
+
+.card, .table-responsive {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.btn, .card {
+  transition: all 0.3s ease;
+}
+
+.btn:hover, .btn:focus, .btn:active,
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.card:hover {
+  animation: pulse 0.5s ease;
+}
+
+
+.container {
+  padding-left: clamp(10px, 5vw, 15px);
+  padding-right: clamp(10px, 5vw, 15px);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: clamp(5px, 3vw, 10px);
+  }
+
+  h1, h2, h3 { 
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .btn {
+    padding: 0.75rem 1rem; 
+    font-size: 0.9rem;
+  }
+}
